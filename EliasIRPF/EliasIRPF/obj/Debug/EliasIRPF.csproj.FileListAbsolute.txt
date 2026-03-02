@@ -1,0 +1,7 @@
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\bin\Debug\EliasIRPF.exe.config
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\bin\Debug\EliasIRPF.exe
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\bin\Debug\EliasIRPF.pdb
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\obj\Debug\EliasIRPF.csproj.AssemblyReference.cache
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\obj\Debug\EliasIRPF.csproj.CoreCompileInputs.cache
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\obj\Debug\EliasIRPF.exe
+C:\Users\paulo\source\repos\EliasIRPF\EliasIRPF\obj\Debug\EliasIRPF.pdb
