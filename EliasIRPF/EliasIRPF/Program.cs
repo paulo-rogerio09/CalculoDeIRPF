@@ -13,25 +13,29 @@ namespace EliasIRPF
     {
         static void Main(string[] args)
         {
-            INSS inss = new INSS();
-            IRPF irpf = new IRPF();
+            Contribuinte c = new Contribuinte();
 
+            Console.WriteLine("digite seu nome:");
+            c._nome = Console.ReadLine();
 
-            Console.WriteLine("Digite o valor do salário bruto: ");
-            double salarioBruto = Convert.ToDouble(Console.ReadLine());
-            Console.WriteLine("Digite quantos dependentes voce tem ");
-            int dependentes = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Digite seu CPF");
+            c._cpf = Console.ReadLine();
 
-            double valorinssDesconto = inss.CalcularINSS(salarioBruto);
-            double valorDependentes = dependentes * 189.59;
-            double valorinss = salarioBruto - (valorinssDesconto + valorDependentes);
-            double valoriepf = irpf.CalcularIRPF(valorinss);
-            double salarioLiquido = salarioBruto - valorinssDesconto - valoriepf;
-            Console.WriteLine($"esse é o valor do seu inss: {valorinssDesconto.ToString("F2")}");
-            Console.WriteLine($"esse é o valor do seu irpf: {valoriepf.ToString("F2")}");
-            Console.WriteLine($"esse é o valor dos seus dependentes: {valorDependentes.ToString("F2")}");
-            Console.WriteLine($"voce tem um salario liquido de {salarioBruto.ToString("F2")} - {valorinssDesconto.ToString("F2")} - {valoriepf.ToString("F2")} = R${salarioLiquido.ToString("F2")}");
+            Console.WriteLine("Digite seu salario bruto: ");
+            c._salarioBruto = Convert.ToDouble(Console.ReadLine());
 
+            Console.WriteLine("Digite seu numero de dependentes: ");
+            c._numeroDependentes = Convert.ToInt32(Console.ReadLine());
+
+            c.AtualizarSalarioLiquido();
+
+            Console.WriteLine($"Nome: {c._nome}");
+            Console.WriteLine($"Desconto INSS: R$ {c.CalcularINSS().ToString("F2")}");
+            Console.WriteLine($"Base de calculo: R$ {c.CalcularBaseCalculo().ToString("F2")}");
+            Console.WriteLine($"Imposto de renda: R$ {c.CalcularIRPF().ToString("F2")}");
+            Console.WriteLine($"Salario liquido final: R$ {c._salarioLiquido.ToString("F2")}");
+
+            Console.ReadKey();
         }
     }
 }

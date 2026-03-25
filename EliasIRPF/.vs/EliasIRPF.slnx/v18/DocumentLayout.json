@@ -1,22 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\",
+  "WorkspaceRootPath": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\source\\repos\\eliasirpf\\eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\source\\repos\\eliasirpf\\eliasirpf\\classes\\irpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\classes\\irpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\source\\repos\\eliasirpf\\eliasirpf\\classes\\inss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\classes\\inss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\source\\repos\\eliasirpf\\eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\documents\\github\\calculodeirpf\\eliasirpf\\eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,56 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IRPF.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\IRPF.cs",
-              "RelativeDocumentMoniker": "EliasIRPF\\classes\\IRPF.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\IRPF.cs",
-              "RelativeToolTip": "EliasIRPF\\classes\\IRPF.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T22:55:33.308Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Contribuinte.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\Contribuinte.cs",
+              "DocumentMoniker": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\classes\\Contribuinte.cs",
               "RelativeDocumentMoniker": "EliasIRPF\\classes\\Contribuinte.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\Contribuinte.cs",
+              "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\classes\\Contribuinte.cs",
               "RelativeToolTip": "EliasIRPF\\classes\\Contribuinte.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T19:24:42.314Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "INSS.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\INSS.cs",
-              "RelativeDocumentMoniker": "EliasIRPF\\classes\\INSS.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\classes\\INSS.cs",
-              "RelativeToolTip": "EliasIRPF\\classes\\INSS.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCIAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T19:29:36.121Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\Program.cs",
               "RelativeDocumentMoniker": "EliasIRPF\\Program.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\EliasIRPF\\EliasIRPF\\Program.cs",
+              "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\Program.cs",
               "RelativeToolTip": "EliasIRPF\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T19:19:54.2Z",
               "EditorCaption": ""
