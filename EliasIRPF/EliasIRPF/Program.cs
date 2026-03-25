@@ -22,7 +22,8 @@ namespace EliasIRPF
             c._cpf = Console.ReadLine();
 
             Console.WriteLine("Digite seu salario bruto: ");
-            c._salarioBruto = Convert.ToDouble(Console.ReadLine());
+            double salarioBruto = Convert.ToDouble(Console.ReadLine());
+            c.SetSalarioBruto(salarioBruto);
 
             Console.WriteLine("Digite seu numero de dependentes: ");
             c._numeroDependentes = Convert.ToInt32(Console.ReadLine());

@@ -6,10 +6,26 @@ namespace EliasIRPF.classes
     {
         public string _nome;
         public string _cpf;
-        public double _salarioBruto;
+        private double _salarioBruto;
         public int _numeroDependentes;
         public double _salarioLiquido;
 
+        public void SetSalarioBruto(double valor)
+        {
+            if (valor < 0)
+            {
+                Console.WriteLine("Erro: O salário não pode ser negativo! Definindo como 0.");
+                _salarioBruto = 0;
+            }
+            else
+            {
+                _salarioBruto = valor;
+            }
+        }
+        public double GetSalarioBruto() 
+        { 
+            return _salarioBruto; 
+        }
         public double CalcularINSS()
         {
             double valorInss = 0;

@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\documents\\github\\calculodeirpf\\eliasirpf\\eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\classes\\contribuinte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|c:\\users\\paulo\\documents\\github\\calculodeirpf\\eliasirpf\\eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E3B9BB8-4EFF-4A70-9A2F-23D2027D9770}|EliasIRPF\\EliasIRPF.csproj|solutionrelative:eliasirpf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "EliasIRPF\\classes\\Contribuinte.cs",
               "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\classes\\Contribuinte.cs",
               "RelativeToolTip": "EliasIRPF\\classes\\Contribuinte.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABJAAAAAAAAAA==",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwAcAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T19:24:42.314Z",
               "EditorCaption": ""
@@ -41,7 +41,7 @@
               "RelativeDocumentMoniker": "EliasIRPF\\Program.cs",
               "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\CalculoDeIRPF\\EliasIRPF\\EliasIRPF\\Program.cs",
               "RelativeToolTip": "EliasIRPF\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T19:19:54.2Z",
               "EditorCaption": ""
